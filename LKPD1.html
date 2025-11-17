@@ -1,0 +1,57 @@
+<!DOCTYPE HTML>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, inistial-scale=1.0">
+<title>Bilangan terbesar</title>
+</head>
+<body>
+<h2>cari bilangan terbesar dari 3 bilangan</h2>
+<label for="A">bilangan A:</label>
+<input type="number" id="A" value="5">
+<br>
+<label for="B">bilangan B:</label>
+<input type="number" id="B" value="2">
+<br>
+<label for="C">bilangan C:</label>
+<input type="number" id="C" value="3">
+<br>
+
+<button onclick="CariTerbesar()"> Cari Terbesar </button>
+<div id="hasil">hasil:</div>
+
+
+<script>
+	function CariTerbesar() {
+	//1. Ambil nilai input dan konversi ke angka
+	let A = parseFloat(document.getElementById('A').value) || 0;
+	let B = parseFloat(document.getElementById('B').value) || 0;
+	let C = parseFloat(document.getElementById('C').value) || 0;
+	
+	let MAX; 
+	// variabel untuk menyimpan nilai terbesar
+	
+	// 2. Logika perbandingan menggunakan if-else
+	MAX = A;
+	
+	//Bandingkan dengan B
+	if (B > MAX) {
+		MAX = B;
+	}
+		
+	//Bandingkan dengan C
+	if (C > MAX) {
+		MAX = C;
+	}
+	
+	
+	
+	// 3. Tampilkan hasil
+	document.getElementById('hasil').innerText =
+		`Bilangan Terbesar adalah: ${MAX}`;
+	}
+</script>
+</body>
+<body>
+<body>marvelino</body>
+</html>
